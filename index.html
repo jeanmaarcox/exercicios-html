@@ -1,11 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Meu primeiro site HTML</title>
 </head>
 <body>
-    
+
+    <!-- Cabecalho -->
+    <header>
+        <h1>Exercicio de HTML</h1>
+    </header>
+
+    <!-- Conteudo Principal -->
+    <main>
+
+        <!-- Lista ordenada e nao ordenada -->
+        <section>
+            <h3>Lista Ordenada - Lista de compras</h3>
+            <ol>
+                <li>Arroz</li>
+                <li>Feijao</li>
+                <li>Leite</li>
+                <li>Ovos</li>
+                <li>Cafe</li>
+            </ol>
+
+            <h3>Lista nao Ordenada - Lista de compras</h3>
+            <ul>
+                <li>Pao</li>
+                <li>Macarrao</li>
+                <li>Sabao em po</li>
+                <li>Papel higienico</li>
+            </ul>
+
+        </section>
+
+        <!-- Imagens e videos -->
+        <section>
+            <h3>Imagem e Video</h3>
+
+            <img src="https://picsum.photos/seed/programacao/560/315" alt="Computador com codigo de programacao na tela" width="560" height="315">
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/rfscVS0vtbw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </section>
+
+        <!-- Formularios -->
+        <section>
+            <h2>Formulario Simples</h2>
+
+            <form>
+                <div>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome"/>
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email"/>
+                </div>
+
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha"/>
+                </div>
+
+                <div>
+                    <label for="menssagem">Menssagem:</label>
+                    <textarea id="menssagem"></textarea>
+                </div>
+
+                <div>
+                    <label for="idade">idade</label>
+                    <input type="number" id="idade" min="10" max="20"/>
+                </div>
+
+                <div>
+                    <label for="cor">Cor</label>
+                    <input type="color" id="cor" />
+                </div>
+
+                <div>
+                    <label for="anexo">Anexo</label>
+                    <input type="file" id="anexo" />
+                </div>
+
+                <button type="reset">Limpar</button>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <!-- Tabela de horarios -->
+        <section>
+            <h2>Horario de Aulas</h2>
+            <table border="1">
+                <tr>
+                    <th>Horario</th>
+                    <th>Segunda</th>
+                    <th>Terca</th>
+                    <th>Quarta</th>
+                    <th>Quinta</th>
+                    <th>Sexta</th>
+                </tr>
+                <tr>
+                    <td>19h as 20h40</td>
+                    <td>Programacao Web</td>
+                    <td>Banco de Dados</td>
+                    <td>Estrutura de Dados</td>
+                    <td>Engenharia de Software</td>
+                    <td>Redes</td>
+                </tr>
+                <tr>
+                    <td>20h50 as 22h30</td>
+                    <td>Banco de Dados</td>
+                    <td>Programacao Web</td>
+                    <td>Engenharia de Software</td>
+                    <td>Estrutura de Dados</td>
+                    <td>Projeto Integrador</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Links favoritos -->
+        <section>
+            <h2>Sites Favoritos</h2>
+            <ol>
+                <li><a href="https://www.youtube.com" target="_blank">Youtube</a></li>
+                <li><a href="https://www.spotify.com" target="_blank">Spotify</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google</a></li>
+            </ol>
+        </section>
+
+    </main>
+
+
+    <!-- Rodape -->
+    <section>
+
+        <footer>
+        <p>&copy; 2026 Meu Site. Todos os direitos reservados.</p>
+        </footer>
+
+    </section>
+
 </body>
 </html>
